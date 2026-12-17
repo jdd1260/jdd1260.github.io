@@ -4,32 +4,29 @@
   "version": "1.0.1",
   "author": "Joel Detweiler <joeldetweiler@gmail.com>",
   "engines": {
-    "node": "18"
+    "node": ">=18"
   },
   "dependencies": {
-    "gatsby": "^4.21.1",
-    "gatsby-link": "^4.21.0",
-    "gatsby-plugin-google-analytics": "^4.21.0",
+    "gatsby": "^5.16.1",
+    "gatsby-plugin-google-analytics": "^5.16.0",
     "gatsby-plugin-google-fonts": "1.0.1",
-    "gatsby-plugin-react-helmet": "^5.21.0",
-    "gatsby-plugin-sass": "^5.21.0",
-    "gatsby-plugin-sharp": "^4.21.0",
-    "gatsby-plugin-typography": "4.21.0",
-    "gatsby-remark-copy-linked-files": "^5.21.0",
-    "gatsby-remark-images": "^6.21.0",
-    "gatsby-source-filesystem": "^4.21.1",
-    "gatsby-transformer-remark": "^5.21.0",
-    "gatsby-transformer-sharp": "^4.21.0",
-    "global": "^4.3.2",
-    "lodash": "^4.17.21",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-helmet": "^6.1.0",
-    "react-icons": "4.4.0",
-    "react-slick": "0.29.0",
-    "react-typography": "^0.16.20",
-    "slick-carousel": "1.8.1",
-    "typography": "^0.16.21",
+    "gatsby-plugin-sass": "^6.16.0",
+    "gatsby-plugin-sharp": "^5.16.0",
+    "gatsby-plugin-typography": "^5.16.0",
+    "gatsby-remark-copy-linked-files": "^6.16.0",
+    "gatsby-remark-images": "^7.16.0",
+    "gatsby-source-filesystem": "^5.16.0",
+    "gatsby-transformer-remark": "^6.16.0",
+    "gatsby-transformer-sharp": "^5.16.0",
+    "global": "^4.4.0",
+    "lodash": "^4.18.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0",
+    "react-slick": "^0.31.0",
+    "react-typography": "^0.16.23",
+    "slick-carousel": "^2.0.0",
+    "typography": "^0.16.24",
     "typography-theme-bootstrap": "0.16.19"
   },
   "keywords": [
@@ -47,7 +44,7 @@
     "deploy": "npm run build && gh-pages --branch master --dist public"
   },
   "devDependencies": {
-    "gh-pages": "^4.0.0",
-    "prettier": "^2.7.1"
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.10.3"
   }
 }

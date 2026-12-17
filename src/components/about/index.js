@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'gatsby'
 
 import { aboutMe, contact } from './text'
 
@@ -17,16 +18,16 @@ const About = () => (
           <div className="columns contact-details">
             <h2>Contact Details</h2>
             <p className="address">
-              <div>{contact.name}</div>
-              <div>{contact.address}</div>
-              <div>{contact.email}</div>
+              <span style={{ display: 'block' }}>{contact.name}</span>
+              <span style={{ display: 'block' }}>{contact.address}</span>
+              <span style={{ display: 'block' }}>{contact.email}</span>
             </p>
           </div>
           <div className="columns download">
             <p>
-              <a href="/resume" className="button">
+              <Link to="/resume" className="button">
                 View Resume
-              </a>
+              </Link>
             </p>
           </div>
         </div>

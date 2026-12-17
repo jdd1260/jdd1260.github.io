@@ -1,4 +1,5 @@
 import React from 'react'
+import SiteHead from '../layouts'
 
 const NotFoundPage = () => (
   <div>
@@ -6,5 +7,7 @@ const NotFoundPage = () => (
     <p>You just hit a route that doesn&#39;t exist... the sadness.</p>
   </div>
 )
+
+export const Head = () => <SiteHead />
 
 export default NotFoundPage

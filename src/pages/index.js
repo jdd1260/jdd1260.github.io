@@ -1,5 +1,4 @@
 import React from 'react'
-import Link from 'gatsby-link'
 
 import '../assets/css/main.css'
 
@@ -8,6 +7,7 @@ import About from '../components/about'
 import Resume from '../components/Resume'
 import Portfolio from '../components/portfolio'
 import Footer from '../components/footer'
+import SiteHead from '../layouts'
 
 const IndexPage = () => (
   <div>
@@ -18,5 +18,7 @@ const IndexPage = () => (
     <Footer />
   </div>
 )
+
+export const Head = () => <SiteHead />
 
 export default IndexPage
