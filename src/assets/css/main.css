@@ -573,7 +573,13 @@ header#home .scrolldown a:hover {
 }
 
 #resume .left-side .education h4,
-#resume .left-side .education h5 {
+#resume .left-side .education h5,
+#resume .work h4,
+#resume .work h5 {
+  margin-bottom: 0.15rem;
+}
+
+#resume .work .item .row {
   margin-bottom: 0.15rem;
 }
 
