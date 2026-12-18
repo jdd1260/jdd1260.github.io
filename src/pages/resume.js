@@ -4,12 +4,15 @@ import '../assets/css/main.css'
 
 import ResumeHeader from '../components/resume-header'
 import Resume from '../components/Resume'
+import SiteHead from '../layouts'
 
-const IndexPage = () => (
+const ResumePage = () => (
   <div>
     <ResumeHeader />
     <Resume showAbout={true} />
   </div>
 )
 
-export default IndexPage
+export const Head = () => <SiteHead />
+
+export default ResumePage
