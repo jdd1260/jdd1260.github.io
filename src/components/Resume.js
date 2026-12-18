@@ -9,12 +9,12 @@ const Resume = ({ showAbout }) => (
   <section id="resume">
     <div className="row">
       <div className="four columns left-side">
-        { showAbout && <About/> }
+        {showAbout && <About />}
+        <Education />
         <Skills />
       </div>
       <div className="eight columns">
         <Work />
-        <Education />
       </div>
     </div>
   </section>

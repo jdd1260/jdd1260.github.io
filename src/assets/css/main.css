@@ -550,6 +550,28 @@ header#home .scrolldown a:hover {
   gap: 2.5rem;
 }
 
+#resume .left-side .education {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+}
+
+#resume .left-side .education .item .row {
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+#resume .left-side .education .columns {
+  width: 100%;
+  flex: none;
+  text-align: left;
+}
+
+#resume .left-side .education h4,
+#resume .left-side .education h5 {
+  margin-bottom: 0.15rem;
+}
+
 #resume h1 {
   font-size: 1.15rem;
   text-transform: uppercase;
