@@ -613,6 +613,9 @@ header#home .scrolldown a:hover {
 #resume .education,
 #resume .skill,
 #resume .about {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
   margin-bottom: 3rem;
 }
 
