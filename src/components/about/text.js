@@ -1,5 +1,5 @@
 export const aboutMe =
-  'Full-stack engineer passionate about well-tested, maintainable code and impactful products. Based in Tacoma, WA — into nature, running, weightlifting, reading, baseball, and dogs.'
+  'Full-stack engineer focused on well-tested, maintainable code and products that matter. Living in Tacoma, WA, where I spend my free time outdoors, running, lifting, reading, and following baseball.'
 
 export const contact = {
   name: 'Joel Detweiler',

@@ -31,4 +31,4 @@ export const skills = [
 ]
 
 export const intro =
-  'Full-stack developer experienced in leading projects across front end, back end, databases, and DevOps—focused on well-tested, performant, and maintainable systems.'
+  'Full-stack engineer with experience leading projects across front end, back end, databases, and DevOps. Focused on building tested, fast, and maintainable systems.'
