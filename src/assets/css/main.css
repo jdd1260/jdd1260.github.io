@@ -647,26 +647,34 @@ header#home .scrolldown a:hover {
 /* Resume Page Header */
 #resume-header {
   background-color: var(--bg-secondary);
-  padding: 3rem 0;
+  padding: 2.5rem 0;
   border-bottom: 1px solid var(--border-subtle);
 }
 
 #resume-header .row {
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+#resume-header .twelve.columns {
+  flex: 1 1 260px;
+  width: auto;
+  text-align: left;
 }
 
 #resume-header .title {
   font-size: clamp(1.75rem, 4vw, 2.5rem);
   font-weight: 800;
   color: var(--text-primary);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
 }
 
 #resume-header .profile {
   display: flex;
   justify-content: center;
-  margin-top: 1rem;
   flex-shrink: 0;
 }
 
@@ -844,6 +852,16 @@ footer#footer .copyright a:hover {
    ========================================================================== */
 
 @media print {
+  @page {
+    size: letter;
+    margin: 0.5in;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
   #nav-wrap,
   #go-top,
   .theme-toggle,
@@ -853,10 +871,81 @@ footer#footer .copyright a:hover {
 
   body {
     background: #ffffff;
-    color: #000000;
+    color: #0f172a;
+    font-size: 10pt;
+    line-height: 1.45;
+  }
+
+  .row {
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    flex-wrap: nowrap;
+    gap: 1.25rem;
+  }
+
+  .four.columns  { width: 33.333%; flex: 0 0 33.333%; }
+  .five.columns  { width: 41.666%; flex: 0 0 41.666%; }
+  .seven.columns { width: 58.333%; flex: 0 0 58.333%; }
+  .eight.columns { width: 66.666%; flex: 0 0 66.666%; }
+  .twelve.columns { width: 100%; flex: 0 0 100%; }
+
+  .text-right {
+    text-align: right;
+  }
+
+  #resume-header {
+    background: transparent;
+    padding: 0 0 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #cbd5e1;
+  }
+
+  #resume-header .title {
+    font-size: 20pt;
+  }
+
+  #resume-header .profile-pic {
+    width: 80px;
+    height: 80px;
+    box-shadow: none;
   }
 
   #resume {
+    background: transparent;
     padding: 0;
+    border-bottom: none;
+  }
+
+  #resume h1 {
+    font-size: 11pt;
+    margin-bottom: 0.75rem;
+  }
+
+  #resume h3 {
+    font-size: 11pt;
+  }
+
+  #resume .work,
+  #resume .education,
+  #resume .skill,
+  #resume .about {
+    margin-bottom: 1.25rem;
+  }
+
+  #resume .item {
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.75rem;
+    break-inside: avoid;
+  }
+
+  .bars ul.skills li {
+    height: 24px;
+    margin-bottom: 0.65rem;
+  }
+
+  .bars ul.skills li em {
+    line-height: 24px;
+    font-size: 8pt;
   }
 }

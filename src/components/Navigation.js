@@ -32,10 +32,6 @@ const Navigation = () => {
   return (
     <nav id="nav-wrap" aria-label="Primary navigation">
       <div className="nav-inner">
-        <a className="nav-brand" href="#home" onClick={closeMenu}>
-          Joel Detweiler
-        </a>
-
         <ul id="nav" className={menuOpen ? 'nav open' : 'nav'}>
           <li className="current">
             <a className="smoothscroll" href="#home" onClick={closeMenu}>
