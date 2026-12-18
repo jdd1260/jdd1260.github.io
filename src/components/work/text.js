@@ -6,6 +6,7 @@ const jobs = [
     title: 'Senior Backend Software Engineer',
     items: [
       'Built and maintained REST APIs using TypeScript, Express, and PostgreSQL',
+      'Improved latency by 15-25% across multiple high-traffic services despite rapidly growing request volume',
       'Led cross-product initiatives to ship new features into legacy codebases',
       'Wrote comprehensive automated test suites to prevent regressions during major refactors',
     ],
